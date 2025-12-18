@@ -1,0 +1,27 @@
+JOHN DOE
+Email: john.doe@email.com | Phone: (555) 123-4567 | LinkedIn: linkedin.com/in/johndoe
+
+PROFESSIONAL SUMMARY
+Experienced software engineer with 5 years of expertise in full-stack development, cloud architecture, and team leadership. Proven track record of delivering scalable web applications and improving system performance.
+
+WORK EXPERIENCE
+
+Senior Software Engineer | Tech Corp | 2020 - Present
+• Led development of microservices architecture reducing system downtime by 40%
+• Managed team of 4 developers and improved deployment frequency by 3x
+• Implemented CI/CD pipelines using Docker and Kubernetes
+• Developed RESTful APIs serving over 1 million requests daily
+
+Software Engineer | StartupXYZ | 2018 - 2020
+• Built responsive web applications using React and Node.js
+• Collaborated with cross-functional teams to deliver features on time
+• Optimized database queries improving page load times by 50%
+
+EDUCATION
+Bachelor of Science in Computer Science | State University | 2014 - 2018
+
+SKILLS
+Programming Languages: JavaScript, TypeScript, Python, Java
+Frameworks: React, Node.js, Express, Django
+Tools: Docker, Kubernetes, AWS, Git, Jenkins
+
