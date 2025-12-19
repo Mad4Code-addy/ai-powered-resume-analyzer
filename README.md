@@ -1,4 +1,4 @@
-# AI Resume Analyzer
+# AI Resume Analyzer collab (saurabh + Aditya)
 
 A production-ready Next.js 14+ application that provides AI-powered resume analysis using Google Gemini API.
 
@@ -61,5 +61,5 @@ npm run dev
 
 ## License
 
-MIT
+
 
